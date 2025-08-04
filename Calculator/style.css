@@ -1,0 +1,32 @@
+* {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+.container {
+    margin: auto;
+    width: 50%;
+    padding: 10px;
+}
+
+.container {
+    width: 90%;
+    max-width: 400px;
+    background-color: rgb(190, 242, 255);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+section {
+    background-color: rgb(255, 246, 206);
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+}
